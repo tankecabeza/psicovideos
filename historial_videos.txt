@@ -10,3 +10,4 @@
 11. El Efecto Franklin
 13. El Efecto Pratfall
 48. El Bostezo Contagioso
+27. Refuerzo Intermitente
