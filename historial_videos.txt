@@ -17,3 +17,4 @@
 23. El Sesgo del Costo Hundido
 14. Bombardeo de Amor
 32. Triángulo de Karpman
+9. Paradoja de la Elección
