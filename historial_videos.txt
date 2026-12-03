@@ -19,3 +19,4 @@
 32. Triángulo de Karpman
 9. Paradoja de la Elección
 12. El Anclaje en Negociación
+33. Técnica BYAF
