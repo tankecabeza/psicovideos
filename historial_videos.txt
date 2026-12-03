@@ -21,3 +21,4 @@
 12. El Anclaje en Negociación
 33. Técnica BYAF
 39. Paradoja de Abilene
+41. Principio de Contraste
