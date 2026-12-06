@@ -32,3 +32,4 @@
 36. Posturas Expansivas
 28. Efecto Espectador
 10. Técnica del Espejo
+34. Efecto de Arrastre
