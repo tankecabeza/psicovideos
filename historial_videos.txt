@@ -33,3 +33,4 @@
 28. Efecto Espectador
 10. Técnica del Espejo
 34. Efecto de Arrastre
+1. Defensa contra manipuladores
