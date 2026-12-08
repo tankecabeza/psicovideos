@@ -37,3 +37,4 @@
 25. Técnica de la Confusión
 44. El Vínculo Traumático
 20. Microexpresión de Desprecio
+19. El Efecto Dunning-Kruger
