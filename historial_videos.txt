@@ -38,3 +38,4 @@
 44. El Vínculo Traumático
 20. Microexpresión de Desprecio
 19. El Efecto Dunning-Kruger
+30. Efecto Forer
