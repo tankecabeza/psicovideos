@@ -40,3 +40,4 @@
 19. El Efecto Dunning-Kruger
 30. Efecto Forer
 18. La Técnica del Disco Rayado
+4. Triangulación Visual
