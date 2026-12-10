@@ -44,3 +44,4 @@
 47. Reactancia Psicológica
 26. Ilusión de Alternativa
 31. Ley de Reciprocidad
+40. Sesgo de Confirmación
