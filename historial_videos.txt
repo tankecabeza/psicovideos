@@ -46,3 +46,4 @@
 31. Ley de Reciprocidad
 40. Sesgo de Confirmación
 46. Sesgo de Supervivencia
+35. El Lenguaje de las Pupilas
