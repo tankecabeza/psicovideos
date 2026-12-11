@@ -47,3 +47,4 @@
 40. Sesgo de Confirmación
 46. Sesgo de Supervivencia
 35. El Lenguaje de las Pupilas
+43. Condicionamiento Clásico
