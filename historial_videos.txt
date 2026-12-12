@@ -2,3 +2,4 @@
 46. Sesgo de Supervivencia
 39. Paradoja de Abilene
 30. Efecto Forer
+48. El Bostezo Contagioso
