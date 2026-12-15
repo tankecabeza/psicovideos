@@ -16,3 +16,4 @@
 19. El Efecto Dunning-Kruger
 21. Ley de Parkinson
 33. Técnica BYAF
+29. El Toque de Midas
