@@ -18,3 +18,4 @@
 33. Técnica BYAF
 29. El Toque de Midas
 41. Principio de Contraste
+26. Ilusión de Alternativa
