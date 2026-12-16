@@ -17,3 +17,4 @@
 21. Ley de Parkinson
 33. Técnica BYAF
 29. El Toque de Midas
+41. Principio de Contraste
