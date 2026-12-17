@@ -26,3 +26,4 @@
 6. Gaslighting Sutil
 27. Refuerzo Intermitente
 32. Triángulo de Karpman
+49. Efecto Zeigarnik en el Amor
