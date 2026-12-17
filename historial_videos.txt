@@ -27,3 +27,4 @@
 27. Refuerzo Intermitente
 32. Triángulo de Karpman
 49. Efecto Zeigarnik en el Amor
+8. Los pies no mienten
