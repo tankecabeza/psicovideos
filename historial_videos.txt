@@ -31,3 +31,4 @@
 42. Efecto de Mera Exposición
 17. El Efecto Pigmalión
 23. El Sesgo del Costo Hundido
+40. Sesgo de Confirmación
