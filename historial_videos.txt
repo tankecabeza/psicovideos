@@ -33,3 +33,4 @@
 23. El Sesgo del Costo Hundido
 40. Sesgo de Confirmación
 7. Efecto Zeigarnik
+14. Bombardeo de Amor
