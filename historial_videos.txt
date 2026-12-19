@@ -35,3 +35,4 @@
 7. Efecto Zeigarnik
 14. Bombardeo de Amor
 3. El Efecto Escasez
+4. Triangulación Visual
