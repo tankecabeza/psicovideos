@@ -42,3 +42,4 @@
 24. El Secreto de los Cuentos
 28. Efecto Espectador
 5. El Efecto Halo
+38. Efecto Spotlight
