@@ -44,3 +44,4 @@
 5. El Efecto Halo
 38. Efecto Spotlight
 35. El Lenguaje de las Pupilas
+45. Ley de Atracción (Proximidad)
