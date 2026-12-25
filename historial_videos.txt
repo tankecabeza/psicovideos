@@ -8,3 +8,4 @@
 35. El Lenguaje de las Pupilas
 9. Paradoja de la Elección
 32. Triángulo de Karpman
+46. Sesgo de Supervivencia
