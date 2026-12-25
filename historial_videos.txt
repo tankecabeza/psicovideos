@@ -9,3 +9,4 @@
 9. Paradoja de la Elección
 32. Triángulo de Karpman
 46. Sesgo de Supervivencia
+3. El Efecto Escasez
