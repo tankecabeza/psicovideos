@@ -10,3 +10,4 @@
 32. Triángulo de Karpman
 46. Sesgo de Supervivencia
 3. El Efecto Escasez
+13. El Efecto Pratfall
