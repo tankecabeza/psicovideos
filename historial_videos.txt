@@ -12,3 +12,4 @@
 3. El Efecto Escasez
 13. El Efecto Pratfall
 49. Efecto Zeigarnik en el Amor
+21. Ley de Parkinson
