@@ -21,3 +21,4 @@
 25. Técnica de la Confusión
 30. Efecto Forer
 28. Efecto Espectador
+26. Ilusión de Alternativa
