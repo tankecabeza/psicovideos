@@ -22,3 +22,4 @@
 30. Efecto Forer
 28. Efecto Espectador
 26. Ilusión de Alternativa
+43. Condicionamiento Clásico
