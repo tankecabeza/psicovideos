@@ -24,3 +24,4 @@
 26. Ilusión de Alternativa
 43. Condicionamiento Clásico
 4. Triangulación Visual
+5. El Efecto Halo
