@@ -25,3 +25,4 @@
 43. Condicionamiento Clásico
 4. Triangulación Visual
 5. El Efecto Halo
+36. Posturas Expansivas
