@@ -34,3 +34,4 @@
 2. Detectar mentiras
 14. Bombardeo de Amor
 38. Efecto Spotlight
+31. Ley de Reciprocidad
