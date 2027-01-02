@@ -39,3 +39,4 @@
 19. El Efecto Dunning-Kruger
 18. La Técnica del Disco Rayado
 12. El Anclaje en Negociación
+40. Sesgo de Confirmación
