@@ -37,3 +37,4 @@
 31. Ley de Reciprocidad
 39. Paradoja de Abilene
 19. El Efecto Dunning-Kruger
+18. La Técnica del Disco Rayado
